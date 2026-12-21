@@ -23,6 +23,17 @@
 - 🧠 Memory — remembers you and your preferences
 - 🔒 Your API key stays on your phone (encrypted)
 
+## 📸 Screenshots
+
+
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-1.jpg" alt="Mufi AI home screen" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-2.jpg" alt="65 characters" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-3.jpg" alt="character list" width="240" /> |
+| <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-4.jpg" alt="more characters" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-5.jpg" alt="language settings" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-6.jpg" alt="Mufi ecosystem" width="240" /> |
+| <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-7.jpg" alt="triggers routines" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-8.jpg" alt="settings" width="240" /> | <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-9.jpg" alt="history memory" width="240" /> |
+| <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/screenshots/screenshot-10.jpg" alt="privacy settings" width="240" /> | | |
+
+
 ## 🛠️ Built With
 Kotlin · Jetpack Compose · Material 3 · Gemini AI · ExoPlayer
 

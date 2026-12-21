@@ -1,0 +1,11 @@
+# Mufi AI
+> Mufi AI is an Urdu AI voice assistant Android app by Muzammil, an Android developer from Lahore, Pakistan.
+## About
+- Developer: Muzammil (Lahore, Pakistan)
+- Platform: Android (Kotlin, Jetpack Compose)
+- Languages: Urdu, English, Roman Urdu
+- Features: natural voice conversation with emotions, 65 character voices, music and video by voice, phone control, memory
+## Links
+- GitHub: https://github.com/mufi-ai-official
+- YouTube: https://www.youtube.com/@MufiAIOfficial
+- Download: https://github.com/mufi-ai-official/MUFI-AI/releases

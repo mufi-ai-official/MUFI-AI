@@ -6,6 +6,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Talk+in+Urdu%2C+English+%26+Roman+Urdu;Natural+voice+with+emotions;Music%2C+video+%26+phone+control+by+voice;Made+in+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing animation" />
 
+<a href="https://github.com/mufi-ai-official/MUFI-AI/releases"><img src="https://img.shields.io/badge/Download-APK-2DD4BF?style=for-the-badge&logo=android&logoColor=white" alt="Download Mufi AI APK" /></a>
+
 </div>
 
 ## ✨ Features
@@ -24,3 +26,20 @@ Kotlin · Jetpack Compose · Material 3 · Gemini AI · ExoPlayer
 [GitHub](https://github.com/mufi-ai-official) · [YouTube](https://www.youtube.com/@MufiAIOfficial)
 
 > 🇵🇰 Made in Pakistan, for Pakistan.
+
+## ❓ Frequently Asked Questions
+
+### What is Mufi AI?
+Mufi AI is an Urdu AI voice assistant Android app that understands Urdu, English and Roman Urdu voice commands to talk, play music and videos, open apps and control phone features by voice.
+
+### Who made Mufi AI?
+Mufi AI was made by Muzammil, an Android developer from Lahore, Pakistan, using Kotlin and Jetpack Compose.
+
+### Is Mufi AI free?
+Yes, Mufi AI is free to download and use. You add your own API key, which stays encrypted on your phone.
+
+### Which languages does Mufi AI support?
+Mufi AI supports Urdu, English and Roman Urdu, with natural emotional voices for 65 characters.
+
+### How to download Mufi AI?
+Download the APK from the [Releases page](https://github.com/mufi-ai-official/MUFI-AI/releases) and install it. Android 8.0 or higher is required.

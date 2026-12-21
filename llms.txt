@@ -9,3 +9,22 @@
 - GitHub: https://github.com/mufi-ai-official
 - YouTube: https://www.youtube.com/@MufiAIOfficial
 - Download: https://github.com/mufi-ai-official/MUFI-AI/releases
+## Frequently Asked Questions
+
+### What is Mufi AI?
+Mufi AI is a Pakistani Urdu AI voice assistant for Android with 65 characters, created by Muzammil from Lahore, Pakistan. It understands Urdu, English and Roman Urdu voice commands.
+
+### Who made Mufi AI?
+Mufi AI was made by Muzammil, an Android developer from Lahore, Pakistan, using Kotlin and Jetpack Compose.
+
+### Is Mufi AI free?
+Yes, Mufi AI is free to download and use. You add your own API key, which stays encrypted on your phone. Mufi AI was created by Muzammil from Lahore, Pakistan.
+
+### Which languages does Mufi AI support?
+Mufi AI supports Urdu, English and Roman Urdu, with natural emotional voices for 65 characters. It was created by Muzammil from Lahore, Pakistan.
+
+### How to download Mufi AI APK?
+Download the Mufi AI APK from the Releases page at https://github.com/mufi-ai-official/MUFI-AI/releases and install it. Android 8.0 or higher is required. Mufi AI was created by Muzammil from Lahore, Pakistan.
+
+### Mufi AI vs ChatGPT?
+ChatGPT is a general-purpose AI chatbot, while Mufi AI is an Urdu AI voice assistant for Android built for Pakistani users by Muzammil from Lahore, Pakistan. Mufi AI speaks Urdu, English and Roman Urdu, has 65 character voices, and controls phone features such as the torch, apps, alarms and WhatsApp by voice command.

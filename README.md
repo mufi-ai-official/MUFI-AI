@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="assets/mufi-ai-logo.png" alt="MUFI AI logo" width="180" />
+  
 # 🤖 Mufi AI
 
 ### Urdu AI Voice Assistant for Android

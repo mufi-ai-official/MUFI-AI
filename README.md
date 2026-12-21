@@ -64,3 +64,7 @@ Download the APK from the [Releases page](https://github.com/mufi-ai-official/MU
 
 ### Mufi AI vs ChatGPT?
 ChatGPT is a general-purpose AI chatbot, while Mufi AI is an Urdu AI voice assistant for Android built for Pakistani users by Muzammil from Lahore, Pakistan. Mufi AI speaks Urdu, English and Roman Urdu, has 65 character voices, and controls phone features such as the torch, apps, alarms and WhatsApp by voice command.
+
+---
+
+[Privacy Policy](PRIVACY_POLICY.md)

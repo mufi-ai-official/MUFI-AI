@@ -9,7 +9,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Talk+in+Urdu%2C+English+%26+Roman+Urdu;Natural+voice+with+emotions;Music%2C+video+%26+phone+control+by+voice;Made+in+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing animation" />
 
 <a href="https://github.com/mufi-ai-official/MUFI-AI/releases"><img src="https://img.shields.io/badge/Download-APK-2DD4BF?style=for-the-badge&logo=android&logoColor=white" alt="Download Mufi AI APK" /></a>
-<img src="https://img.shields.io/github/v/release/mufi-ai-official/MUFI-AI?style=for-the-badge&color=2DD4BF&label=Latest%20Release" alt="Latest release" />
+<img src="https://img.shields.io/github/v/release/mufi-ai-official/MUFI-AI?include_prereleases&style=for-the-badge&color=2DD4BF&label=Latest%20Release" alt="Latest release" />
 <img src="https://img.shields.io/github/downloads/mufi-ai-official/MUFI-AI/total?style=for-the-badge&color=0a0a18&label=Downloads" alt="Downloads" />
 
 </div>

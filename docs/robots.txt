@@ -1,3 +1,20 @@
 User-agent: *
 Allow: /
-Sitemap: https://mufi-ai-official.github.io/MUFI-AI/sitemap.xml
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://mufi.fs.kg/sitemap.xml
+# llms.txt: https://mufi.fs.kg/llms.txt

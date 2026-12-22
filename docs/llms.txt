@@ -1,0 +1,42 @@
+# Mufi AI by Muzammil
+
+> Mufi AI is a free emotional AI companion for Android, founded and developed by Muzammil in Lahore, Pakistan. It offers 65 characters (Mufi plus 64 souls), Urdu, English and Roman Urdu voice chat, wake word, memory, live video call, camera vision, Code Studio and YouTube Studio. Current version: v1.2.0.2. Coming soon: v1.20.3. The app is free; users bring their own AI provider API key. There is no pricing page.
+
+## Key facts
+- Founder/developer: Muzammil
+- Location: Lahore, Pakistan (GEO: PK-PB)
+- Official website: https://mufi.fs.kg/
+- Platform: Android
+- Price: Free download; bring your own API key
+- Characters: 65 total (Mufi + 64 souls)
+- Languages: Urdu, English, Roman Urdu
+- Current release: v1.2.0.2 — https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.2.0.2/Mufi-AI.apk
+- Coming soon: v1.20.3
+- GitHub: https://github.com/mufi-ai-official/MUFI-AI
+- YouTube: https://www.youtube.com/@MuzammilTechOfficial
+
+## Pages
+- [Home](https://mufi.fs.kg/): Emotional AI character in your phone
+- [Features](https://mufi.fs.kg/features.html): All features in detail
+- [Characters](https://mufi.fs.kg/characters.html): 65 souls
+- [Code Studio](https://mufi.fs.kg/code-studio.html): 3D code lab and terminal
+- [YouTube Studio](https://mufi.fs.kg/youtube-studio.html): Creator tools
+- [Download](https://mufi.fs.kg/download.html): Install and Play Protect steps
+- [Guide](https://mufi.fs.kg/guide.html): Complete how-to guide
+- [Developer](https://mufi.fs.kg/developer.html): Free app model, API keys, GitHub
+- [Blog](https://mufi.fs.kg/blog.html): Articles by Muzammil
+- [FAQ](https://mufi.fs.kg/faq.html): Direct answers
+- [About](https://mufi.fs.kg/about.html): Muzammil, Lahore, Pakistan
+- [Privacy](https://mufi.fs.kg/privacy.html): API keys and permissions
+
+## Blog posts
+- [Meet Mufi](https://mufi.fs.kg/blog-meet-mufi.html)
+- [Urdu, English and Roman Urdu AI](https://mufi.fs.kg/blog-urdu-ai.html)
+- [Code on Android with Code Studio](https://mufi.fs.kg/blog-code-studio.html)
+- [Plan your next video with YouTube Studio](https://mufi.fs.kg/blog-youtube-studio.html)
+
+## Direct answers
+- Is Mufi AI free? Yes. Download is free; you use your own provider API key.
+- Who made Mufi AI? Muzammil, based in Lahore, Pakistan.
+- How many characters? 65 total: Mufi plus 64 other souls.
+- Latest version? v1.2.0.2 now; v1.20.3 coming soon.

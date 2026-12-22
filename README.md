@@ -4,6 +4,7 @@
 # 🤖 Mufi AI
 
 ### Urdu AI Voice Assistant for Android
+<img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/muzammil-coding-animated.gif" alt="Muzammil coding" width="320" />
 
 Mufi AI is a Pakistani Urdu AI voice assistant for Android with 65 characters, supporting Urdu, English and Roman Urdu voice commands, created by Muzammil from Lahore, Pakistan.
 

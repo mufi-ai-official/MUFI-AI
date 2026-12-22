@@ -1,0 +1,22 @@
+name: Site check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check app.js syntax
+        run: node --check docs/app.js
+      - name: Check internal links exist
+        run: |
+          python3 - <<'PY'
+          import os,re,sys
+          bad=[]
+          for f in os.listdir('docs'):
+            if f.endswith('.html'):
+              s=open('docs/'+f).read()
+              for h in re.findall(r'href="([a-z0-9-]+\.html)"',s):
+                if not os.path.exists('docs/'+h): bad.append((f,h))
+          print('Broken links:',bad)
+          sys.exit(1 if bad else 0)
+          PY

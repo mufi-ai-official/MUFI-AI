@@ -40,3 +40,10 @@
 - Who made Mufi AI? Muzammil, based in Lahore, Pakistan.
 - How many characters? 65 total: Mufi plus 64 other souls.
 - Latest version? v1.2.0.2 now; v1.20.3 coming soon.
+
+## More pages
+- [Screenshots](https://mufi.fs.kg/screenshots.html): All 10 real app screens
+- [Reviews](https://mufi.fs.kg/reviews.html): Honest feedback, no fake ratings
+- [Support](https://mufi.fs.kg/support.html): Troubleshooting and bug reports
+- [Voice and memory blog](https://mufi.fs.kg/blog-voice-memory.html)
+- [Live call blog](https://mufi.fs.kg/blog-live-call.html)

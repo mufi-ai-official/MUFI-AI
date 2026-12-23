@@ -33,3 +33,5 @@ body{margin:0;background:radial-gradient(900px 500px at 15% -5%,#0e749066,transp
 details{background:#0b1d3d;border:1px solid #22d3ee33;border-radius:14px;padding:14px 18px;margin:10px 0}
 details summary{cursor:pointer;color:#fff;font-weight:700}
 @media(max-width:640px){.muzammil-avatar{flex-direction:column;text-align:center}.founder-gif{width:160px;height:160px}}
+
+.foot{grid-template-columns:1.3fr repeat(4,1fr)}@media(max-width:900px){.foot{grid-template-columns:1fr 1fr}}

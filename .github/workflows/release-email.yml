@@ -1,0 +1,45 @@
+name: Release email to opted-in users
+# Free: GitHub Actions is free for this public repo. Secrets live only in
+# Settings > Secrets and variables > Actions (see RELEASE_EMAIL.md).
+'on':
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to announce (for example v7.2.0)
+        required: true
+        default: v0.0.0-test
+      dry_run:
+        description: Dry run (count recipients, send nothing)
+        type: boolean
+        required: true
+        default: true
+permissions:
+  contents: read
+jobs:
+  email:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check script syntax
+        run: python -m py_compile .github/scripts/send_release_email.py
+      - name: Install Firestore client
+        run: pip install --quiet google-cloud-firestore
+      - name: Send release email
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          RELEASE_NAME: ${{ github.event.release.name || inputs.tag }}
+          RELEASE_URL: ${{ github.event.release.html_url || 'https://mufi.fs.kg/download.html' }}
+          RELEASE_NOTES: ${{ github.event.release.body || '' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || 'false' }}
+        run: python .github/scripts/send_release_email.py

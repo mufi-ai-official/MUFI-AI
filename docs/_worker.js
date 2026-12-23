@@ -1,0 +1,1 @@
+export default{async fetch(request,env){const url=new URL(request.url);if(url.pathname.startsWith('/__/')){const target='https://mufi-ai-549cd.firebaseapp.com'+url.pathname+url.search;return fetch(new Request(target,request));}return env.ASSETS.fetch(request);}};

@@ -87,3 +87,5 @@ if(page==='blog'&&!document.getElementById('new-posts')){var m=document.querySel
 (function(){if(document.querySelector('script[src*="adsbygoogle.js"]'))return;var s=document.createElement('script');s.async=true;s.crossOrigin='anonymous';s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8616035013441413';document.head.appendChild(s);})();
 // Login link in shared navigation (2026-12-23)
 (function(){var n=document.querySelector('.navlinks')||document.querySelector('nav');if(n&&!n.querySelector('a[href="login.html"]')){var a=document.createElement('a');a.href='login.html';a.textContent='Login';n.appendChild(a);}})();
+/* Account nav: profile name/photo + logout instead of Login (see auth.js) */
+(function(){if(document.querySelector('script[src$="auth.js"]'))return;var s=document.createElement('script');s.src=(location.pathname.includes('/blog/')?'../':'')+'auth.js';s.defer=true;document.head.appendChild(s)})();

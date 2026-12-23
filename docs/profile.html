@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Profile | Mufi AI by Muzammil</title><meta name="description" content="Your Mufi AI account profile: email verification, release email updates and account settings.">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<style>.profile-wrap{max-width:760px;margin:0 auto;padding:110px 20px 70px}.profile-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:30px}.profile-head{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.profile-head img,.profile-initial{width:96px;height:96px;border-radius:50%;object-fit:cover}.profile-initial{display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#22d3ee,#818cf8);color:#04121f;font-size:42px;font-weight:800}.badge{display:inline-block;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:700}.ok{background:rgba(34,197,94,.18);color:#4ade80}.warn{background:rgba(234,179,8,.18);color:#facc15}.profile-card label{display:block;margin:18px 0 6px;font-weight:600}.profile-card input[type=text],.profile-card input[type=url]{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:inherit}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font-weight:700;background:linear-gradient(135deg,#22d3ee,#818cf8);color:#04121f}.btn.ghost{background:none;border:1px solid rgba(255,255,255,.3);color:inherit}.muted{opacity:.75}#msg{margin-top:16px;min-height:1.4em}</style></head>
+<body><main class="profile-wrap"><div class="profile-card" id="card"><p>Loading your profile…</p></div></main>
+<script src="app.js"></script><script src="auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+var cfg={apiKey:'AIzaSyDgb5Gp-C5XQGNFInpbuerLeWi-dc1SsA8',authDomain:'mufi-ai-549cd.firebaseapp.com',projectId:'mufi-ai-549cd',storageBucket:'mufi-ai-549cd.firebasestorage.app',messagingSenderId:'617655915098',appId:'1:617655915098:web:8849fe462374c47c0fbe63'};
+if(!firebase.apps.length)firebase.initializeApp(cfg);
+var auth=firebase.auth(),db=firebase.firestore(),card=document.getElementById('card');
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function say(t){document.getElementById('msg').textContent=t}
+auth.onAuthStateChanged(async function(user){
+ if(!user){card.innerHTML='<h1>Your profile</h1><p class="muted">You are not signed in yet.</p><div class="row"><a class="btn" href="login.html">Login or create account</a></div>';return}
+ var p={};try{var d=await db.collection('users').doc(user.uid).get();if(d.exists)p=d.data()}catch(e){}
+ var name=p.name||user.displayName||'',photo=p.photoURL||user.photoURL||'',since=user.metadata&&user.metadata.creationTime?new Date(user.metadata.creationTime).toLocaleDateString():'—';
+ card.innerHTML='<div class="profile-head">'+(photo?'<img src="'+esc(photo)+'" alt="Profile photo" referrerpolicy="no-referrer">':'<span class="profile-initial">'+esc((name||user.email||'M').charAt(0).toUpperCase())+'</span>')+'<div><h1>'+esc(name||'Mufi user')+'</h1><p class="muted">'+(p.username?'@'+esc(p.username)+' · ':'')+esc(user.email||'')+'</p><span class="badge '+(user.emailVerified?'ok':'warn')+'">'+(user.emailVerified?'✓ Email verified':'⚠ Email not verified')+'</span></div></div>'
+ +'<p class="muted">Member since '+esc(since)+(p.phoneFull?' · '+esc(p.phoneFull):'')+' · Sign-in: '+esc(p.provider||(user.providerData[0]&&user.providerData[0].providerId)||'email')+'</p>'
+ +(user.emailVerified?'':'<p>Welcome to Mufi! Please verify your email so you can recover your account and receive release updates.</p><div class="row"><button class="btn" id="resend">Resend verification email</button><button class="btn ghost" id="refresh">I have verified — refresh</button></div>')
+ +'<label for="name">Display name</label><input id="name" type="text" value="'+esc(name)+'" autocomplete="name">'
+ +'<label for="photo">Profile photo URL (optional)</label><input id="photo" type="url" value="'+esc(photo)+'" placeholder="https://…">'
+ +'<label><input id="release" type="checkbox" '+(p.releaseEmails?'checked':'')+'> Email me when a new Mufi version is released</label>'
+ +'<div class="row"><button class="btn" id="save">Save profile</button><button class="btn ghost" id="reset">Forgot / reset password</button><button class="btn ghost" id="logout">Logout</button></div><p id="msg" role="status"></p>';
+ var resend=document.getElementById('resend');if(resend)resend.onclick=async function(){try{await user.sendEmailVerification({url:'https://mufi.fs.kg/profile.html',handleCodeInApp:false});say('Verification email sent to '+user.email+'. Check your inbox and spam folder.')}catch(e){say(e.message)}};
+ var refresh=document.getElementById('refresh');if(refresh)refresh.onclick=async function(){await user.reload();location.reload()};
+ document.getElementById('save').onclick=async function(){var n=document.getElementById('name').value.trim(),ph=document.getElementById('photo').value.trim();try{await user.updateProfile({displayName:n||null,photoURL:ph||null});await db.collection('users').doc(user.uid).set({name:n,photoURL:ph,email:user.email,releaseEmails:document.getElementById('release').checked,updatedAt:firebase.firestore.FieldValue.serverTimestamp()},{merge:true});try{localStorage.removeItem('mufiProfileCache')}catch(e){}say('Profile saved. Reloading…');setTimeout(function(){location.reload()},700)}catch(e){say(e.message)}};
+ document.getElementById('reset').onclick=async function(){if(!user.email){say('No email on this account.');return}try{await auth.sendPasswordResetEmail(user.email);say('Password reset email sent to '+user.email+'.')}catch(e){say(e.message)}};
+ document.getElementById('logout').onclick=function(){window.mufiLogout()};
+});
+</script></body></html>

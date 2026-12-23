@@ -2,7 +2,7 @@
 
 All notable changes to MUFI AI will be documented in this file.
 
-## v1.1.0 — 21 Dec 2026
+## v1.20.3 — 23 Dec 2026  ### Fixed  - Security, Play Protect & Install Fix Update — improved install safety and Google Play Protect guidance. - Download: [MufiAi_v1.20.3.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.3/MufiAi_v1.20.3.apk)  ## v1.1.0 — 21 Dec 2026
 
 ### Changed
 

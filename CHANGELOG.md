@@ -2,7 +2,21 @@
 
 All notable changes to MUFI AI will be documented in this file.
 
-## v1.20.3 — 23 Dec 2026  ### Fixed  - Security, Play Protect & Install Fix Update — improved install safety and Google Play Protect guidance. - Download: [MufiAi_v1.20.3.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.3/MufiAi_v1.20.3.apk)  ## v1.1.0 — 21 Dec 2026
+## v1.20.4 — 23 Dec 2026
+
+### Fixed
+
+- Crash fix update — crash fixed, stability improved.
+- Download: [MufiAi_v1.20.4.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.4/MufiAi_v1.20.4.apk)
+
+## v1.20.3 — 23 Dec 2026
+
+### Fixed
+
+- Security, Play Protect & Install Fix Update — improved install safety and Google Play Protect guidance.
+- Download: [MufiAi_v1.20.3.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.3/MufiAi_v1.20.3.apk)
+
+## v1.1.0 — 21 Dec 2026
 
 ### Changed
 
@@ -20,4 +34,3 @@ All notable changes to MUFI AI will be documented in this file.
 ### Added
 
 - First public pre-release of MUFI AI, an Urdu voice assistant for Android.
-

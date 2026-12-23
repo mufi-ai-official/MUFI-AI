@@ -35,3 +35,5 @@ details summary{cursor:pointer;color:#fff;font-weight:700}
 @media(max-width:640px){.muzammil-avatar{flex-direction:column;text-align:center}.founder-gif{width:160px;height:160px}}
 
 .foot{grid-template-columns:1.3fr repeat(4,1fr)}@media(max-width:900px){.foot{grid-template-columns:1fr 1fr}}
+
+.navlinks .btn{order:99}

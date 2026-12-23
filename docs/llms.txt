@@ -1,6 +1,6 @@
 # Mufi AI by Muzammil
 
-> Mufi AI is a free emotional AI companion for Android, founded and developed by Muzammil in Lahore, Pakistan. It offers 65 characters (Mufi plus 64 souls), Urdu, English and Roman Urdu voice chat, wake word, memory, live video call, camera vision, Code Studio and YouTube Studio. Current version: v1.2.0.2. Coming soon: v1.20.3. The app is free; users bring their own AI provider API key. There is no pricing page.
+> Mufi AI is a free emotional AI companion for Android, founded and developed by Muzammil in Lahore, Pakistan. It offers 65 characters (Mufi plus 64 souls), Urdu, English and Roman Urdu voice chat, wake word, memory, live video call, camera vision, Code Studio and YouTube Studio. Current version: v1.20.3. The app is free; users bring their own AI provider API key. There is no pricing page.
 
 ## Key facts
 - Founder/developer: Muzammil
@@ -10,8 +10,8 @@
 - Price: Free download; bring your own API key
 - Characters: 65 total (Mufi + 64 souls)
 - Languages: Urdu, English, Roman Urdu
-- Current release: v1.2.0.2 — https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.2.0.2/Mufi-AI.apk
-- Coming soon: v1.20.3
+- Current release: v1.20.3 — https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.3/MufiAi_v1.20.3.apk
+- Latest release: v1.20.3 — Security, Play Protect & Install Fix Update
 - GitHub: https://github.com/mufi-ai-official/MUFI-AI
 - YouTube: https://www.youtube.com/@MuzammilTechOfficial
 
@@ -39,7 +39,7 @@
 - Is Mufi AI free? Yes. Download is free; you use your own provider API key.
 - Who made Mufi AI? Muzammil, based in Lahore, Pakistan.
 - How many characters? 65 total: Mufi plus 64 other souls.
-- Latest version? v1.2.0.2 now; v1.20.3 coming soon.
+- Latest version? v1.20.3.
 
 ## More pages
 - [Screenshots](https://mufi.fs.kg/screenshots.html): All 10 real app screens

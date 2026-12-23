@@ -55,3 +55,6 @@
 - [Camera Vision](https://mufi.fs.kg/blog-camera-vision.html): Available now - camera vision, live call and pocket mode
 - [Coming Soon Accounts](https://mufi.fs.kg/blog-coming-soon-accounts.html): Coming soon - accounts, login and Google sign-in are not yet available
 - [Login](https://mufi.fs.kg/login.html): Coming soon design preview, UI only; sends and stores no data, Google button does not sign in
+
+- Update 2026-12-23: Mufi accounts are now live at https://mufi.fs.kg/login.html with Firebase Email/Password and Google sign-in; profiles (name, username, phone and country code) are stored in Cloud Firestore.
+

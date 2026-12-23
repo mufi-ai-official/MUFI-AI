@@ -13,7 +13,7 @@
 - Current release: v1.20.4 — https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.4/MufiAi_v1.20.4.apk
 - Latest release: v1.20.4 — Crash fix update — crash fixed, stability improved
 - GitHub: https://github.com/mufi-ai-official/MUFI-AI
-- YouTube: https://www.youtube.com/@MuzammilTechOfficial
+- YouTube: https://www.youtube.com/@MufiAIOfficial
 
 ## Pages
 - [Home](https://mufi.fs.kg/): Emotional AI character in your phone
@@ -33,7 +33,7 @@
 - [Meet Mufi](https://mufi.fs.kg/blog-meet-mufi.html)
 - [Urdu, English and Roman Urdu AI](https://mufi.fs.kg/blog-urdu-ai.html)
 - [Code on Android with Code Studio](https://mufi.fs.kg/blog-code-studio.html)
-- [Plan your next video with YouTube Studio](https://mufi.fs.kg/blog-youtube-studio.html)
+- [Plan your next video with YouTube Studio](https://mufi.fs.kg/blog-youtube-studio.html) - [Live call guide](https://mufi.fs.kg/blog-live-call.html): Live video call with Mufi AI characters - [Voice and memory](https://mufi.fs.kg/blog-voice-memory.html): How Mufi AI remembers you
 
 ## Direct answers
 - Is Mufi AI free? Yes. Download is free; you use your own provider API key.

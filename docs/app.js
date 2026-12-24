@@ -89,3 +89,5 @@ if(page==='blog'&&!document.getElementById('new-posts')){var m=document.querySel
 (function(){var n=document.querySelector('.navlinks')||document.querySelector('nav');if(n&&!n.querySelector('a[href="login.html"]')){var a=document.createElement('a');a.href='login.html';a.textContent='Login';n.appendChild(a);}})();
 /* Account nav: profile name/photo + logout instead of Login (see auth.js) */
 (function(){if(document.querySelector('script[src$="auth.js"]'))return;var s=document.createElement('script');s.src=(location.pathname.includes('/blog/')?'../':'')+'auth.js';s.defer=true;document.head.appendChild(s)})();
+/* Official social links: Instagram + TikTok in footer (2026-12-24) */
+(function(){var yt=document.querySelector('footer a[href*="youtube.com/"]');if(!yt||document.querySelector('footer a[href*="instagram.com/mufiaiofficial"]'))return;yt.insertAdjacentHTML('afterend','<a href="https://instagram.com/mufiaiofficial" target="_blank" rel="noopener">Instagram</a><a href="https://tiktok.com/@mufiaiofficial" target="_blank" rel="noopener">TikTok</a>');})();

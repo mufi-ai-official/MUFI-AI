@@ -6,7 +6,7 @@
 ### Urdu AI Voice Assistant for Android
 <img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/muzammil-coding-animated.gif" alt="Muzammil coding" width="320" />
 
-Mufi AI is a Pakistani Urdu AI voice assistant for Android with 65 characters, supporting Urdu, English and Roman Urdu voice commands, created by Muzammil from Lahore, Pakistan.
+Mufi AI is a Pakistani Urdu AI voice assistant for Android with 65 characters, supporting Urdu, English and Roman Urdu voice commands, created by Muzammil from Lahore, Pakistan. Latest release: **v1.21.0 — Intelligence & Connectivity** (published 24 December 2026, 137 MB APK) with web search, offline brain, reminders, image generation and Live Calls. [Download](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.21.0/MufiAi_v1.21.0.apk) · [Release notes](https://github.com/mufi-ai-official/MUFI-AI/releases/tag/v1.21.0) · [Blog post](https://mufi.fs.kg/blog-v1-21-0-intelligence-connectivity.html)
 
 <div align="center"><img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/mufi-3d-animation.gif" alt="Mufi AI 3D animation" width="640" /></div>
 
@@ -69,4 +69,4 @@ ChatGPT is a general-purpose AI chatbot, while Mufi AI is an Urdu AI voice assis
 ---
 
 [Privacy Policy](PRIVACY_POLICY.md)
- **Latest release: v1.20.4** (23 December 2026) — Crash fix update — crash fixed, stability improved. [Download MufiAi_v1.20.4.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.20.4/MufiAi_v1.20.4.apk)
+ **Latest release: v1.21.0** (23 December 2026) — Crash fix update — crash fixed, stability improved. [Download MufiAi_v1.21.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.21.0/MufiAi_v1.21.0.apk)

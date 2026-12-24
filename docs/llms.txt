@@ -53,8 +53,16 @@
 - [Wake Word and Voice](https://mufi.fs.kg/blog-wake-word-voice.html): Available now - wake word, push-to-talk and spoken replies
 - [Memory and Daily Picks](https://mufi.fs.kg/blog-memory-daily-picks.html): Available now - personal memory and daily picks
 - [Camera Vision](https://mufi.fs.kg/blog-camera-vision.html): Available now - camera vision, live call and pocket mode
-- [Coming Soon Accounts](https://mufi.fs.kg/blog-coming-soon-accounts.html): Coming soon - accounts, login and Google sign-in are not yet available
-- [Login](https://mufi.fs.kg/login.html): Coming soon design preview, UI only; sends and stores no data, Google button does not sign in
+- [Accounts Now Live](https://mufi.fs.kg/blog-accounts-now-live.html): Available now - website accounts and login are now live at https://mufi.fs.kg/login.html with email or Google sign-in
+- [Login](https://mufi.fs.kg/login.html): Available now - accounts and login are now live at https://mufi.fs.kg/login.html with email or Google sign-in
 
 - Update 2026-12-23: Mufi accounts are now live at https://mufi.fs.kg/login.html with Firebase Email/Password and Google sign-in; profiles (name, username, phone and country code) are stored in Cloud Firestore.
 
+
+
+## New blog posts 2026-12-24
+- [Code Studio in Your Pocket: Learn, Write and Debug on Android](https://mufi.fs.kg/blog-code-studio-debugging.html): Available now - 3D code lab and terminal-style workspace for learning, writing code and step-by-step debugging
+- [YouTube Studio: From One Idea to a Ready Video Plan](https://mufi.fs.kg/blog-youtube-studio-creators.html): Available now - video ideas, hooks, scripts, titles, descriptions, tags, thumbnail concepts and Shorts ideas
+- [Study and Writing Help That Teaches, Not Just Answers](https://mufi.fs.kg/blog-study-writing-help.html): Available now - study explanations, summaries, exam plans, step-by-step homework and maths, essays, translation and language practice
+- [Mufi Accounts Are Now Live on the Website](https://mufi.fs.kg/blog-accounts-now-live.html): Available now - website accounts at https://mufi.fs.kg/login.html with email or Google sign-in; release-email sending is coming soon and not active yet
+- [Coming Soon: An Honest Look at What Is Next for Mufi AI](https://mufi.fs.kg/blog-coming-soon-roadmap.html): Coming soon - planned in-app ads later, Google Play listing in preparation, support email routing and voice improvements, with no promised dates

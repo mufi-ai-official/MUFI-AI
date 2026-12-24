@@ -70,3 +70,8 @@
 ## Official social links
 - Instagram: https://instagram.com/mufiaiofficial
 - TikTok: https://tiktok.com/@mufiaiofficial
+
+## Upcoming release
+- Upcoming: v1.21.0 — Intelligence & Connectivity (APK not yet published; current published release remains v1.20.4). Offline chat for time, date, maths, reminders and battery; daily briefing; instant voice call; smart updates; social links; branding, privacy and support updates; UI and crash fixes. Expected size about 140 MB.
+- [Mufi AI v1.21.0 — Intelligence & Connectivity (Upcoming)](https://mufi.fs.kg/blog-v1-21-0-intelligence-connectivity.html): Upcoming release details; no v1.21.0 APK download yet.
+- Website: https://mufi.fs.kg/ · Support: support@mufi.fs.kg

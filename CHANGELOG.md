@@ -2,13 +2,13 @@
 
 All notable changes to MUFI AI will be documented in this file.
 
-## v1.21.0 — Intelligence & Connectivity (Upcoming)
+## v1.21.0 — Intelligence & Connectivity — 24 Dec 2026
 
-> Status: Upcoming. The v1.21.0 APK has not been published yet; the current published release is v1.20.4. Expected size: about 140 MB.
+> Status: Published 24 December 2026. Download: [MufiAi_v1.21.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.21.0/MufiAi_v1.21.0.apk) (137 MB) · [Release notes](https://github.com/mufi-ai-official/MUFI-AI/releases/tag/v1.21.0)
 
 ### Added
 
-- Offline chat essentials — time, date, maths, reminders and battery status work offline.
+- Web search, offline brain, reminders, image generation and Live Calls, plus offline chat essentials — time, date, maths, reminders and battery status work offline.
 - Daily briefing.
 - Instant voice call.
 - Smart updates.
@@ -18,7 +18,7 @@ All notable changes to MUFI AI will be documented in this file.
 
 - UI fixes and crash fixes.
 
-- Details: [Mufi AI v1.21.0 — Intelligence & Connectivity (Upcoming)](https://mufi.fs.kg/blog-v1-21-0-intelligence-connectivity.html)
+- Details: [Mufi AI v1.21.0 — Intelligence & Connectivity — Now Available](https://mufi.fs.kg/blog-v1-21-0-intelligence-connectivity.html)
 
 ## v1.20.4 — 23 Dec 2026
 

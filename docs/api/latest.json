@@ -1,0 +1,11 @@
+{
+  "versionName": "1.22.0",
+  "versionCode": 20,
+  "downloadUrl": "https://mufi.fs.kg/download.html",
+  "notes": "MUFI AI v1.22.0 Advanced Upgrade & Long-Term Memory: sensitive-memory consent gate, upgraded update checker with SHA-256 verification, mandatory-update dialog support, new Settings section Updates & Advanced Memory, current/latest version display and manual Check for Updates. APK upload pending; download page will provide the file when published.",
+  "sha256": "06CDD6D78D534B63080816F4A0E3CB390A8CF0DC5E12E992DF7C881515F1D0B9",
+  "releaseDate": "2026-12-25",
+  "sizeMb": 137,
+  "mandatory": false,
+  "minSupportedVersionCode": 15
+}

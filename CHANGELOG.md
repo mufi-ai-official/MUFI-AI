@@ -2,6 +2,21 @@
 
 All notable changes to MUFI AI will be documented in this file.
 
+## v1.22.0 — Advanced Upgrade & Long-Term Memory — 25 Dec 2026
+
+> Status: Announced 25 December 2026. APK pending — build verified (versionCode 20), phone verification pending. v1.21.0 remains the current downloadable release. Update metadata: [docs/api/latest.json](docs/api/latest.json) · [Blog post](https://mufi.fs.kg/blog-v1-22-0-advanced-upgrade-memory.html)
+
+### Added
+
+- Sensitive-action consent, so sensitive actions ask before they run.
+- Advanced upgrade flow with an update checker that verifies the download with SHA verification.
+- Mandatory update dialog for required updates.
+- Settings sections for Updates & Advanced Memory, including long-term memory controls.
+
+### Notes
+
+- The v1.22.0 APK is not published yet; do not treat the v1.21.0 download as v1.22.0.
+
 ## v1.21.0 — Intelligence & Connectivity — 24 Dec 2026
 
 > Status: Published 24 December 2026. Download: [MufiAi_v1.21.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.21.0/MufiAi_v1.21.0.apk) (137 MB) · [Release notes](https://github.com/mufi-ai-official/MUFI-AI/releases/tag/v1.21.0)

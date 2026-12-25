@@ -69,4 +69,4 @@ ChatGPT is a general-purpose AI chatbot, while Mufi AI is an Urdu AI voice assis
 ---
 
 [Privacy Policy](PRIVACY_POLICY.md)
- **Latest release: v1.23.0** (24 December 2026) — Intelligence & Connectivity — web search, offline brain, reminders, image generation and Live Calls. [Download MufiAi_v1.23.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.23.0/MufiAi_v1.23.0.apk)
+ **Latest release: v1.23.0** (25 December 2026) — Personal Memory Core, Digital Twin & Workspace — Personal Memory Core, Digital Twin scaffold, Guardian, Workspace Assistant, Dynamic Workspace, Council, Life Trainer and identity fixes. [Download MufiAi_v1.23.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.23.0/MufiAi_v1.23.0.apk)

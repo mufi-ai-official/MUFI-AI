@@ -2,6 +2,28 @@
 
 All notable changes to MUFI AI will be documented in this file.
 
+## v1.23.0 — Personal Memory Core, Digital Twin & Workspace — 25 Dec 2026
+
+> Status: Published 25 December 2026. Download: [MufiAi_v1.23.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.23.0/MufiAi_v1.23.0.apk) (137 MB, versionCode 21). SHA-256: `34BFD477529D9D552224CCA3D4D5BF8D0F8D62AA26A354E984AE67B6DE5B6882`. Update metadata: [docs/api/latest.json](docs/api/latest.json) · [Blog post](https://mufi.fs.kg/blog-v1-23-0-personal-memory-core.html) 
+
+### Added
+
+- Personal Memory Core.
+- Digital Twin scaffold.
+- Guardian.
+- Workspace Assistant.
+- Dynamic Workspace.
+- Council.
+- Life Trainer. 
+
+### Fixed
+
+- Identity fixes. 
+
+### Notes
+
+- The v1.23.0 APK is published and is the current download.
+
 ## v1.22.0 — Advanced Upgrade & Long-Term Memory — 25 Dec 2026
 
 > Status: Published 25 December 2026. Download: [MufiAi_v1.22.0.apk](https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.22.0/MufiAi_v1.22.0.apk) (137 MB, versionCode 20). Update metadata: [docs/api/latest.json](docs/api/latest.json) · [Blog post](https://mufi.fs.kg/blog-v1-22-0-advanced-upgrade-memory.html)
@@ -15,7 +37,7 @@ All notable changes to MUFI AI will be documented in this file.
 
 ### Notes
 
-- The v1.22.0 APK is published and is the current download.
+- The v1.22.0 APK was published on 25 December 2026.
 
 ## v1.21.0 — Intelligence & Connectivity — 24 Dec 2026
 

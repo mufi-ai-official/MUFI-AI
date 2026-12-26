@@ -82,3 +82,11 @@
 - [Smart In-App Updates](https://mufi.fs.kg/blog-smart-in-app-updates.html): Available now - Smart In-App Updates and official social links; Google Play coming soon, not yet available
 - [Instant AI Voice Call](https://mufi.fs.kg/blog-instant-voice-call.html): Available now - Instant AI Voice Call tile and Live Calls
 - [Official Setup Guide and Support](https://mufi.fs.kg/blog-official-setup-support.html): Available now - setup guide on YouTube/TikTok and support@mufi.fs.kg; Instagram verification and Facebook Page not yet
+
+
+## New blog posts 2026-12-26
+- [Personal Memory Core and My Identity](https://mufi.fs.kg/blog-personal-memory-core-identity.html): Available now - Personal Memory Core and identity fixes in v1.23.0; Digital Twin is a first scaffold, not finished
+- [Workspace Assistant and Dynamic Workspace](https://mufi.fs.kg/blog-workspace-assistant-dynamic-workspace.html): Available now - workspace tools in v1.23.0 with Guardian, Council and Life Trainer
+- [Sensitive Memory Consent](https://mufi.fs.kg/blog-sensitive-memory-consent.html): Available now - health, secret and person memories saved only after consent; push notifications not yet
+- [Live Camera Test Video](https://mufi.fs.kg/blog-live-camera-test-video.html): Available now - public camera test identifying everyday objects; distinct character voices not yet
+- [Bring Your Own API Key](https://mufi.fs.kg/blog-bring-your-own-api-key.html): Available now - free download with your own API key; Google Play and in-app ads not yet

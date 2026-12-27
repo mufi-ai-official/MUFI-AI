@@ -72,7 +72,7 @@
 - TikTok: https://tiktok.com/@mufiaiofficial
 
 ## Latest release
-- Published: v1.21.0 — Intelligence & Connectivity on 24 December 2026. Download: https://github.com/mufi-ai-official/MUFI-AI/releases/download/v1.21.0/MufiAi_v1.21.0.apk (137 MB). Offline chat for time, date, maths, reminders and battery; web search, image generation, Live Calls, daily briefing; instant voice call; smart updates; social links; branding, privacy and support updates; UI and crash fixes. APK size 137 MB.
+- Published: v1.23.0 on 25 December 2026 (137 MB APK, versionCode 21). Download: https://github.com/mufi-ai-official/MUFI-AI/releases/tag/v1.23.0 — Personal Memory Core, My Identity, Digital Twin scaffold, Guardian, Workspace Assistant, Dynamic Workspace, Council and Life Trainer per release notes.
 - [Mufi AI v1.21.0 — Intelligence & Connectivity — Now Available)](https://mufi.fs.kg/blog-v1-21-0-intelligence-connectivity.html): Published release details; v1.21.0 APK available to download now.
 - Website: https://mufi.fs.kg/ · Support: support@mufi.fs.kg
 
@@ -90,3 +90,10 @@
 - [Sensitive Memory Consent](https://mufi.fs.kg/blog-sensitive-memory-consent.html): Available now - health, secret and person memories saved only after consent; push notifications not yet
 - [Live Camera Test Video](https://mufi.fs.kg/blog-live-camera-test-video.html): Available now - public camera test identifying everyday objects; distinct character voices not yet
 - [Bring Your Own API Key](https://mufi.fs.kg/blog-bring-your-own-api-key.html): Available now - free download with your own API key; Google Play and in-app ads not yet
+
+## New blog posts 2026-12-27
+- [Watch Mufi Remember: The Public Memory Test Video](https://mufi.fs.kg/blog-memory-test-video.html): Available now: watch the public Mufi AI memory test video on YouTube; distinct voices for all 65 characters are not yet available.
+- [Mufi AI Premium: What Is Planned, and What Is Not Live Yet](https://mufi.fs.kg/blog-premium-plan-coming-soon.html): Coming soon: a Premium plan with a 7-day trial has been decided for Mufi AI, but it is not live yet and no price or date has been announced.
+- [Guardian, Council and Life Trainer in Mufi AI v1.23.0](https://mufi.fs.kg/blog-guardian-council-life-trainer.html): Available now in v1.23.0 release notes: Guardian, Council and Life Trainer join Workspace Assistant and Dynamic Workspace.
+- [How Mufi AI Will Stay Free: Ads Explained Honestly](https://mufi.fs.kg/blog-how-mufi-stays-free-ads.html): Coming soon: in-app ads are planned to support the free Mufi AI download, but no ads are showing in the app yet.
+- [Three Camera Shorts: Mufi AI Sees a Charger, Keys and a Toothbrush](https://mufi.fs.kg/blog-camera-shorts-youtube.html): Available now: three Mufi AI camera Shorts are public on YouTube; Instagram posting is paused while verification is pending.

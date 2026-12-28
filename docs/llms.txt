@@ -97,3 +97,15 @@
 - [Guardian, Council and Life Trainer in Mufi AI v1.23.0](https://mufi.fs.kg/blog-guardian-council-life-trainer.html): Available now in v1.23.0 release notes: Guardian, Council and Life Trainer join Workspace Assistant and Dynamic Workspace.
 - [How Mufi AI Will Stay Free: Ads Explained Honestly](https://mufi.fs.kg/blog-how-mufi-stays-free-ads.html): Coming soon: in-app ads are planned to support the free Mufi AI download, but no ads are showing in the app yet.
 - [Three Camera Shorts: Mufi AI Sees a Charger, Keys and a Toothbrush](https://mufi.fs.kg/blog-camera-shorts-youtube.html): Available now: three Mufi AI camera Shorts are public on YouTube; Instagram posting is paused while verification is pending.
+
+## New blog posts 2026-12-28
+
+- [Switch Languages Mid-Conversation: Urdu, English and Roman Urdu in Mufi AI](https://mufi.fs.kg/blog-language-switching-urdu-english.html): Available now: chat in Urdu, English or Roman Urdu and switch naturally in one Mufi AI conversation; distinct voices for all 65 characters are not yet available.
+
+- [Web Search and Image Generation in Mufi AI](https://mufi.fs.kg/blog-web-search-image-generation.html): Available now: web search and image generation are listed among Mufi AI features; a Google Play listing and in-app ads are not live yet.
+
+- [Kahani and Poetry: Storytelling with Mufi AI in Urdu](https://mufi.fs.kg/blog-storytelling-poetry-urdu.html): Available now: storytelling and poetry in Mufi AI, from kahani and dastan to ghazal mood; wider offline use beyond the essentials is not yet available.
+
+- [Business, Career and Professional Writing Help in Mufi AI](https://mufi.fs.kg/blog-business-career-writing.html): Available now: business ideas, career guidance, emails, CVs and money basics in Mufi AI; the Premium plan is decided but not live yet.
+
+- [Calm, Voice Journaling and Sleep Stories with Mufi AI](https://mufi.fs.kg/blog-calm-journaling-sleep-stories.html): Available now: calm reflection, voice journaling, motivation coaching and sleep stories in Mufi AI; push notifications and release emails are not active yet.

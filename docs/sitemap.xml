@@ -11,7 +11,7 @@
 <url><loc>https://mufi.fs.kg/guide.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 <url><loc>https://mufi.fs.kg/faq.html</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 <url><loc>https://mufi.fs.kg/support.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
-<url><loc>https://mufi.fs.kg/blog.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://mufi.fs.kg/blog.html</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://mufi.fs.kg/blog-coming-soon-accounts.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
 <url><loc>https://mufi.fs.kg/blog-meet-mufi.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
 <url><loc>https://mufi.fs.kg/blog-urdu-ai.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
@@ -33,5 +33,10 @@
   <url><loc>https://mufi.fs.kg/blog-code-studio-30-day-roadmap.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://mufi.fs.kg/blog-youtube-studio-7-day-calendar.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://mufi.fs.kg/blog-troubleshooting-guide.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
-  </urlset>
+    <url><loc>https://mufi.fs.kg/blog-daily-briefing-morning-routine.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mufi.fs.kg/blog-reminders-habits-that-stick.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mufi.fs.kg/blog-image-generation-prompt-guide.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mufi.fs.kg/blog-web-search-verify-answers.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mufi.fs.kg/blog-android-permissions-explained.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+</urlset>
 
